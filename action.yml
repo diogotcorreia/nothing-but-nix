@@ -168,7 +168,7 @@ runs:
 
         # Mount filesystem
         sudo mkdir -p /nix
-        sudo mount LABEL=nix /nix -o noatime,nobarrier,nodiscard,compress=zstd:1,space_cache=v2,commit=120
+        sudo mount LABEL=nix /nix
         sudo df -h
 
         # Create /nix/build for Nix's build-dir setting
